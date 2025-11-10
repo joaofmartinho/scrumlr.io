@@ -15,6 +15,7 @@ const (
 	Joy         ReactionType = "joy"
 	Celebration ReactionType = "celebration"
 	Poop        ReactionType = "poop"
+	Sad         ReactionType = "sad"
 )
 
 func (reaction *ReactionType) UnmarshalJSON(b []byte) error {
@@ -25,7 +26,7 @@ func (reaction *ReactionType) UnmarshalJSON(b []byte) error {
 	}
 	unmarshalledReaction := ReactionType(s)
 	switch unmarshalledReaction {
-	case Thinking, Heart, Like, Dislike, Joy, Celebration, Poop:
+	case Thinking, Heart, Like, Dislike, Joy, Celebration, Poop, Sad:
 		*reaction = unmarshalledReaction
 		return nil
 	}

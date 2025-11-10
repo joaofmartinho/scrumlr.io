@@ -8,7 +8,7 @@ import (
 )
 
 func TestReactionTypeEnum(t *testing.T) {
-	values := []ReactionType{Thinking, Heart, Like, Dislike, Joy, Celebration, Poop}
+	values := []ReactionType{Thinking, Heart, Like, Dislike, Joy, Sad, Celebration, Poop}
 	for _, value := range values {
 		var reactionType ReactionType
 		err := reactionType.UnmarshalJSON([]byte(fmt.Sprintf("\"%s\"", value)))
